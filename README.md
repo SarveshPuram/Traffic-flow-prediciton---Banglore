@@ -1,11 +1,5 @@
 # Bangalore Traffic Prediction
 
-## Authors
-- **Sarvesh Puram** — 2023A2PS0231P — f20230231@pilani.bits-pilani.ac.in
-- **Pranav** — f20230362@pilani.bits-pilani.ac.in
-- **Trarsh**
-- **Sasank Tumpati** — sasanktumpati16@gmail.com
-
 ## Overview
 This repository contains the code and notebooks for analyzing Bengaluru traffic data and training baseline and Random Forest models on the data.
 
