@@ -1,0 +1,25 @@
+[project]
+name = "fods-assignment"
+version = "0.1.0"
+description = "FODS Assignment - Bangalore Traffic Flow Prediction"
+readme = "README.md"
+authors = [
+    {name = "Sarvesh Puram", email = "f20230231@pilani.bits-pilani.ac.in"},
+    {name = "Pranav", email = "f20230362@pilani.bits-pilani.ac.in"},
+    {name = "Trarsh"},
+    {name = "Sasank Tumpati", email = "sasanktumpati16@gmail.com"},
+]
+requires-python = ">=3.12"
+dependencies = [
+    "kaggle>=1.7.4.5",
+    "matplotlib>=3.10.7",
+    "notebook>=7.4.7",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "plotly>=6.3.1",
+    "pydantic>=2.12.3",
+    "pytest>=8.4.2",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "xgboost>=3.1.1",
+]
